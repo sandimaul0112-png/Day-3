@@ -1,0 +1,40 @@
+avalanche-day3-frontend/
+│
+├─ src/
+│  ├─ app/
+│  │  ├─ layout.tsx
+│  │  ├─ page.tsx
+│  │  └─ globals.css
+│  │
+│  ├─ components/
+│  │  └─ ContractUI.tsx
+│  │
+│  └─ contracts/
+│     └─ contract.ts
+│
+├─ public/
+│
+├─ package.json
+├─ tsconfig.json
+├─ tailwind.config.js
+├─ postcss.config.js
+└─ README.md
+
+---
+
+## ✨ Fitur UI
+- Wallet status (dummy)
+- Address wallet tampil
+- Network: Avalanche Fuji
+- Tombol **Read Contract**
+- Tombol **Write Contract**
+- Status transaksi: Pending / Success (dummy)
+
+---
+
+## ▶️ Cara Menjalankan Project
+```bash
+npm install
+npm run dev
+
+http://localhost:3000
